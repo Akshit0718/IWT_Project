@@ -34,17 +34,7 @@ LiquorLux is a demo online store for wines, beers and spirits, designed around t
 
 - HTML
 - CSS
-- JavaScript (if used)
 - Hosted on GitHub Pages
-
-## 🚀 Run Locally
-
-```bash
-git clone https://github.com/Akshit0718/IWT_Project.git
-cd IWT_Project
-```
-
-Then open `index.html` in your browser.
 
 ## 📄 Disclaimer
 
